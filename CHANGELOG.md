@@ -29,6 +29,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Empty `definition-nl` values
 - Tag `parentUri` of PositionalAccuracy
 
+### Fixed
+- Nutsvoorzieninglink.startknoop NL definition
+- Nutsvoorzieninglink.eindknoop NL definition
+
 ## 3.0
 
 ### Aanpassingen [versie 3.0](https://belgif.github.io/thematic/models/cable-pipe/) tov [versie 2.3](https://overheid.vlaanderen.be/help/file/1176/download?token=ndmVBd4y).
