@@ -8,30 +8,41 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Unreleased
 
 ### Added
-- Missing tags for GeneriekeLink, Adres, Netwerk, LinkSet, Knoop, Link, Meeteenheid, Lengteeenheid, 
+- AP: Missing tags for GeneriekeLink, Adres, Netwerk, LinkSet, Knoop, Link, Meeteenheid, Lengteeenheid, 
   Nutsvoorzieningnetwerkelement.verticalPositionDetail, Nutsvoorzieningnetwerk.beschermdGebied
 
 ### Changed
-- Apply PascalCase and CamelCase
-- Replace abbreviations
-- Use values of label-en for missing values in ap-label-en
-- Use values of definition-en for missing values in ap-definition-en
-- Use values of label-nl for missing values in ap-label-nl
+- AP: Apply PascalCase and CamelCase
+- AP: Replace abbreviations
+- AP: Use values of label-en for missing values in ap-label-en
+- AP: Use values of definition-en for missing values in ap-definition-en
+- AP: Use values of label-nl for missing values in ap-label-nl
+- VOC: Apply PascalCase and CamelCase
+- VOC: Use values of label-nl for missing values in ap-label-nl
+- VOC: Replace abbreviations
 
 ### Removed
-- Empty `ap-usageNote-nl` values
-- Empty `ap-usageNote-en` values
-- Empty `usageNote-nl` values
-- Empty `usageNote-en` values
-- Empty `ap-definition-en` values
-- Empty `ap-definition-nl` values
-- Empty `definition-en` values
-- Empty `definition-nl` values
-- Tag `parentUri` of PositionalAccuracy
+- AP: Empty `ap-usageNote-nl` values
+- AP: Empty `ap-usageNote-en` values
+- AP: Empty `usageNote-nl` values
+- AP: Empty `usageNote-en` values
+- AP: Empty `ap-definition-en` values
+- AP: Empty `ap-definition-nl` values
+- AP: Empty `definition-en` values
+- AP: Empty `definition-nl` values
+- AP: Tag `parentUri` of PositionalAccuracy
+- VOC: Empty `ap-usageNote-nl` values
+- VOC: Empty `ap-usageNote-en` values
+- VOC: Empty `usageNote-nl` values
+- VOC: Empty `usageNote-en` values
+- VOC: Empty `ap-definition-en` values
+- VOC: Empty `ap-definition-nl` values
+- VOC: Empty `definition-en` values
+- VOC: Empty `definition-nl` values
 
 ### Fixed
-- Nutsvoorzieninglink.startknoop NL definition
-- Nutsvoorzieninglink.eindknoop NL definition
+- AP: Nutsvoorzieninglink.startknoop NL definition
+- AP: Nutsvoorzieninglink.eindknoop NL definition
 
 ## 3.0
 
