@@ -10,6 +10,8 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - AP: Missing tags for GeneriekeLink, Adres, Netwerk, LinkSet, Knoop, Link, Meeteenheid, Lengteeenheid, 
   Nutsvoorzieningnetwerkelement.verticalPositionDetail, Nutsvoorzieningnetwerk.beschermdGebied
+- VOC: EAP file and config
+- VOC: templates
 
 ### Changed
 - AP: Apply PascalCase and CamelCase
