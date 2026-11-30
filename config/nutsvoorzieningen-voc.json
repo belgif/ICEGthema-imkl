@@ -4,7 +4,7 @@
     "type": "voc",
     "eap": "IMKL-LD-voc.eap",
     "diagram": "IMKL-LD",
-    "template": "OSLO-Nutsvoorzieningen-voc.j2",
+    "template": "nutsvoorzieningen-voc.j2",
     "title": "OSLO Nutsvoorzieningen",
     "publication-state": "https://data.vlaanderen.be/id/concept/StandaardStatus/ErkendeStandaard",
     "publication-date": "2024-02-06",
