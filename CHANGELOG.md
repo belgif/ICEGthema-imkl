@@ -41,6 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - VOC: Empty `ap-definition-nl` values
 - VOC: Empty `definition-en` values
 - VOC: Empty `definition-nl` values
+- VOC: Tag `parentUri` of PositionalAccuracy
 
 ### Fixed
 - AP: Nutsvoorzieninglink.startknoop NL definition
