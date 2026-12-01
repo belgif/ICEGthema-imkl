@@ -1,3 +1,54 @@
+# Changelog
+
+All notable changes to this project will be documented in this file.
+
+The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## Unreleased
+
+### Added
+- AP: Missing tags for GeneriekeLink, Adres, Netwerk, LinkSet, Knoop, Link, Meeteenheid, Lengteeenheid, 
+  Nutsvoorzieningnetwerkelement.verticalPositionDetail, Nutsvoorzieningnetwerk.beschermdGebied
+- VOC: EAP file and config
+- VOC: templates
+
+### Changed
+- AP: Apply PascalCase and CamelCase
+- AP: Replace abbreviations
+- AP: Use values of label-en for missing values in ap-label-en
+- AP: Use values of definition-en for missing values in ap-definition-en
+- AP: Use values of label-nl for missing values in ap-label-nl
+- VOC: Apply PascalCase and CamelCase
+- VOC: Use values of label-nl for missing values in ap-label-nl
+- VOC: Replace abbreviations
+
+### Removed
+- AP: Empty `ap-usageNote-nl` values
+- AP: Empty `ap-usageNote-en` values
+- AP: Empty `usageNote-nl` values
+- AP: Empty `usageNote-en` values
+- AP: Empty `ap-definition-en` values
+- AP: Empty `ap-definition-nl` values
+- AP: Empty `definition-en` values
+- AP: Empty `definition-nl` values
+- AP: Tag `parentUri` of PositionalAccuracy
+- VOC: Empty `ap-usageNote-nl` values
+- VOC: Empty `ap-usageNote-en` values
+- VOC: Empty `usageNote-nl` values
+- VOC: Empty `usageNote-en` values
+- VOC: Empty `ap-definition-en` values
+- VOC: Empty `ap-definition-nl` values
+- VOC: Empty `definition-en` values
+- VOC: Empty `definition-nl` values
+- VOC: Tag `parentUri` of PositionalAccuracy
+
+### Fixed
+- AP: Nutsvoorzieninglink.startknoop NL definition
+- AP: Nutsvoorzieninglink.eindknoop NL definition
+
+## 3.0
+
 ### Aanpassingen [versie 3.0](https://belgif.github.io/thematic/models/cable-pipe/) tov [versie 2.3](https://overheid.vlaanderen.be/help/file/1176/download?token=ndmVBd4y).
 - OPMERKING: de oude versie was louter op een XML-platform gericht, de nieuwe default op een RDF-platform maar ook andere platformen (waaronder XML) zijn mogelijk.
 - Zelfspecialisaties geëlimineerd
